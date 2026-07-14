@@ -1,0 +1,14 @@
+[
+    {
+        "name": "SBI",
+        "annual_rate": 6.9
+    },
+    {
+        "name": "HDFC",
+        "annual_rate": 7.0
+    },
+    {
+        "name": "ICICI",
+        "annual_rate": 7.1
+    }
+]
